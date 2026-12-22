@@ -2,7 +2,7 @@
 Type=Application
 Name=请求技术支持
 GenericName=远程支持
-Comment=按需开启限时远程支持，可选时长（默认 2 小时，到期自动关闭）
+Comment=按需开启限时远程支持，可选时长（默认 48 小时，到期自动关闭）
 Exec=tailcat-launcher
 Terminal=true
 Icon=utilities-terminal
